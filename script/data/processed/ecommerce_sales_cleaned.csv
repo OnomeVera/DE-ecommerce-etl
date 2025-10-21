@@ -1,0 +1,6 @@
+Order_id,customer_name,product,quantity,price_per_item,shipping_cost,total_cost,total_discount
+101,Vera,Laptop,1,200,24,224,0.0
+102,Victor,mouse_pad,3,340,56,1076,107.6
+105,Oluwatobi,PS5,5,540,67,2767,276.7
+107,Christy,desktop,1,700,89,789,78.9
+121,Dammy,notepad,4,232,23,951,95.1
